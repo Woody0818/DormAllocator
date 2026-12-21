@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+data/*.xlsx
+!data/DEMO_虚构测试数据.xlsx
+
+storage/
+venv/
+.idea/
+*.pyc
+.env

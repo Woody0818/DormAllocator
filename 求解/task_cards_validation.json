@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-29",
+  "unit_tests": 53,
+  "full_ui": "passed",
+  "task_ui": "passed",
+  "task_cards_ui": "passed",
+  "browser": "Streamlit1.67 nonlocalhost HTTP, native popover room grid and members verified",
+  "fixtures": "synthetic only",
+  "changes": [
+    "numbered_editable_applications",
+    "optional_avoid_and_questions",
+    "one_to_five_question_cards",
+    "multiple_protection_cards",
+    "single_popup_number_or_room_picker",
+    "temporary_scope_effective_without_save",
+    "explicit_dataset_level_scope_defaults",
+    "legacy_task_migration_without_rule_loss"
+  ],
+  "source_questionnaire_hash_unchanged": true
+}

@@ -1,0 +1,33 @@
+{
+  "ui_schema": 10,
+  "unit_tests": 64,
+  "unit_tests_passed": true,
+  "ui_full_flow_passed": true,
+  "data_unchanged": true,
+  "saved_scheme_policy": "explicit_save_only",
+  "settings_duplicate_detection": false,
+  "overall": "absolute_five_metrics_only_max_green_min_red",
+  "comparison_scopes": [
+    "current_run",
+    "selected_saved_schemes"
+  ],
+  "feedback_workbook_layout_passed": true,
+  "save_dialog_and_once_per_candidate_passed": true,
+  "task_ui_flow_passed": true,
+  "task_browser_user_environment_passed": true,
+  "task_optimization": [
+    "min_moved",
+    "min_max_loss",
+    "min_total_cost"
+  ],
+  "original_score_formula_unchanged": true,
+  "task_cards_ui_passed": true,
+  "popup_room_picker_browser_passed": true,
+  "explicit_questionnaire_scope_save_passed": true,
+  "whole_application_config_roundtrip_passed": true,
+  "config_source_guard_passed": true,
+  "feedback_five_saved_not_run": true,
+  "participation_three_modes_passed": true,
+  "saved_adjustment_readonly_ui_passed": true,
+  "saved_report_restart_passed": true
+}

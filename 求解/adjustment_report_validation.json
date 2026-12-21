@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "unit_tests": 64,
+  "task_end_to_end_ui": "passed",
+  "full_ui": "passed",
+  "browser": "nested readonly expanders and results passed in user Streamlit environment",
+  "checks": [
+    "full_immutable_report",
+    "nested_task_questions",
+    "no_edit_buttons",
+    "reopen_after_restart",
+    "full_final_room_roster",
+    "mean_min_jain_changes",
+    "manual_adjustment_snapshot",
+    "legacy_recovery_guard",
+    "legacy_source_deleted_fallback"
+  ],
+  "test_data": "synthetic only; actual allocations unchanged"
+}

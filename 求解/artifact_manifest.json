@@ -1,0 +1,272 @@
+{
+  "code": [
+    {
+      "path": "app.py",
+      "sha256": "6657297274498ca9e96ed6c5044b4d26aed1e74c7df381a1e2b63b2c379ed792"
+    },
+    {
+      "path": "config.json",
+      "sha256": "6f88bfd3d160896fc8f5b01e7591606537bb265938b8e56633b9e4531da3c9b5"
+    },
+    {
+      "path": "generate_examples.py",
+      "sha256": "11c54971b2b713ae59a9c478aade220ca060c4f4ee9ed551b3f048fe65616c4b"
+    },
+    {
+      "path": "install.bat",
+      "sha256": "f80907d35eb27873bf36f037ad453ec12ef0b7ac4400014b40ab3968df53216d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a6117bc6b381f75fdda9ffd5df9c2a563d8378acb5abc3f94a49be4f9d68f6a7"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "0603338edb03c2fc6eeee0290e4293a517ce9cc345161e71136908df41eb0315"
+    },
+    {
+      "path": "run.bat",
+      "sha256": "2565ba1345faa7c6094585ed78dca49914f4199c43a1a8b014bc70b8558877fc"
+    },
+    {
+      "path": "run_venv.bat",
+      "sha256": "20c84934f6c35e87f144ba894f75cf740cb89fc88d3081c6a1dbaaa8faabbf92"
+    },
+    {
+      "path": "self_check.py",
+      "sha256": "a19561bf6f3a0f76e9dee285e340e90175bcf2f99a06f08e2a895f809cb7bc74"
+    },
+    {
+      "path": "验证记录.txt",
+      "sha256": "02fb38a3633fa484c3aea30d84e46c477bfba7f55678cab66a5bd035a60288cf"
+    },
+    {
+      "path": "dorm\\adjustments.py",
+      "sha256": "9a3edac4e723683f645c682d871a6b9990027f046f8250675b7421760388d5f7"
+    },
+    {
+      "path": "dorm\\adjustment_reports.py",
+      "sha256": "6fb5961cab1dc4946b264ab7dc33d0540794b4014df889dca31fb35f2f9ab366"
+    },
+    {
+      "path": "dorm\\adjustment_report_ui.py",
+      "sha256": "ca86f3fb247cf6e2270ee54ceb899fec4fda0b3194bd74064d75ddf17685c55e"
+    },
+    {
+      "path": "dorm\\application_configs.py",
+      "sha256": "e330fea55464321641b87ed2f51d94ed3c25dbc3b493764755848cae4bd5b0fb"
+    },
+    {
+      "path": "dorm\\application_configs_ui.py",
+      "sha256": "1088fce5b3f3a528b421c505bc646bf439934baad20100fa45f71fc11076db95"
+    },
+    {
+      "path": "dorm\\archive.py",
+      "sha256": "fa82eccad2f519d32ff8075eb89732d39fcf462262fb6a5f780069cffbf122e0"
+    },
+    {
+      "path": "dorm\\costs.py",
+      "sha256": "467f849e9587ec66e41a33b656b0c6f8093d0b77a9d0a02f1db8cd131f84d686"
+    },
+    {
+      "path": "dorm\\exporting.py",
+      "sha256": "dd9636bb1b5a84818a19cf6a6103f54167c9361f74dd55ab2e75341217370f57"
+    },
+    {
+      "path": "dorm\\extensions.py",
+      "sha256": "bd4d61044852a3d46d6af691a62e148e0d4272b09691ff2270477fe7b9b6ccb4"
+    },
+    {
+      "path": "dorm\\feedback_export.py",
+      "sha256": "6028d4fa7db3f1484af5e1d7f677450b46f384d16c05750bf06091906832c175"
+    },
+    {
+      "path": "dorm\\grouping.py",
+      "sha256": "3b21614eb746707629a919334673227687aa1ed4e913a92d1e700c347dd3e108"
+    },
+    {
+      "path": "dorm\\layout.py",
+      "sha256": "7094defefb3618b22213b98531f1eafafc487e37a8827dbed4e60f4308633905"
+    },
+    {
+      "path": "dorm\\parsing.py",
+      "sha256": "dfc84a091eeeb974655bea45885fea439288732c0546bb876c50fcb9501021af"
+    },
+    {
+      "path": "dorm\\participation.py",
+      "sha256": "64a5e2b99d1699766ec3cf430c44904dfbd3be019937f85cdf8eded0969ced43"
+    },
+    {
+      "path": "dorm\\people_picker.py",
+      "sha256": "3949350970c777a6257cf4afca153f2d96c05bbff374624d1e290dfe259d1eb4"
+    },
+    {
+      "path": "dorm\\presentation.py",
+      "sha256": "c26bd74790a53580d37291e3b66d6cbe299f71c21d27f1c7e5d8928fd8104d97"
+    },
+    {
+      "path": "dorm\\questionnaire.py",
+      "sha256": "7ec21465da3a6e0098d681e6b013f0d1af45c2b22f7cbad8acdd840e0134eda4"
+    },
+    {
+      "path": "dorm\\review.py",
+      "sha256": "d71cf9b316a63a199feba3d823922a15d6867c7ea6e98af5611f8160220b4ec4"
+    },
+    {
+      "path": "dorm\\runtime.py",
+      "sha256": "e6f2d76ecb0df0a1ad2777d7aed3fef1e3eb5d883ec8466a6daf8161657b670d"
+    },
+    {
+      "path": "dorm\\solver.py",
+      "sha256": "b181532920b4be44711630434858e194c4a7434f5a0eae66e2b325c5eef3dd6e"
+    },
+    {
+      "path": "dorm\\tasks.py",
+      "sha256": "25edf78563a77e153d359b93aa8dd485dee3be432dd543cfe3cef33e6055794b"
+    },
+    {
+      "path": "dorm\\tasks_ui.py",
+      "sha256": "40e8e7336b5bfa7796aad254e4a111a71cb542105d4424d4109d0a97d94c8f2a"
+    },
+    {
+      "path": "dorm\\task_editor.py",
+      "sha256": "1d88f64b28b7e58037f6ebd652a5a032a9bfdd2c669d8c200508f1c0ad0e12f9"
+    },
+    {
+      "path": "dorm\\views.py",
+      "sha256": "bd127cece2c291d50267407c3475e0fe5419040643ad4707d68c86fbb7d83fb8"
+    },
+    {
+      "path": "dorm\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests\\application_configs_ui_check.py",
+      "sha256": "68884f1ffd8629e3a668de40831810803618c53121f5dd1c101a46fff706b3b4"
+    },
+    {
+      "path": "tests\\scale_check.py",
+      "sha256": "89a6209917585ffc2e4bb6b4bc39e7864a6221aece01d0610ab35c440c5943a2"
+    },
+    {
+      "path": "tests\\task_cards_ui_check.py",
+      "sha256": "3aaafadb0d2dd67a3a65efad090170a8fd856c4830a68a4aaf8010440f2ed2bf"
+    },
+    {
+      "path": "tests\\task_ui_check.py",
+      "sha256": "b37802eb95b833bb2dcfa441f7a022efae9598a369c0a9639ba1a84fbf063e11"
+    },
+    {
+      "path": "tests\\test_adjustment_reports.py",
+      "sha256": "07894a50d8eb7f2897bee3b846e7b9794443a0d1626d0ed1d7c4c03ac9947b63"
+    },
+    {
+      "path": "tests\\test_application_configs.py",
+      "sha256": "deefde9a78391081c87d3c39ddf1a7a76180dbca84f86589907d561dae8b3ebb"
+    },
+    {
+      "path": "tests\\test_feedback.py",
+      "sha256": "58d7f8f65b1ea124382f20e75e8c87c5f01eb646594e67ac3e8ecddeb03a92e4"
+    },
+    {
+      "path": "tests\\test_participation.py",
+      "sha256": "e7ad7233f5b9196eba9e80c112f89861fbb54032e34b6ceaf82ee3da965dd615"
+    },
+    {
+      "path": "tests\\test_runtime.py",
+      "sha256": "3662ce5d7c5bdad1377ce59ecaa6f311eb3e05898e081287b2fd9565756ddfd4"
+    },
+    {
+      "path": "tests\\test_system.py",
+      "sha256": "7421a452ccec162b4a55bef778d1ace4e62ea7643801a84fd8378d2f632affab"
+    },
+    {
+      "path": "tests\\test_tasks.py",
+      "sha256": "abe97660a421cc0351b241d2db89eb78ca8a5471e21b8e887e451e66d4e333d8"
+    },
+    {
+      "path": "tests\\test_task_editor.py",
+      "sha256": "a29bcb2e24f1da10f0460f1938eef26910e2ce9ac459a66ccc03e628460a48bd"
+    },
+    {
+      "path": "tests\\test_v4.py",
+      "sha256": "d86a8de088be95f56119b8ff4c7b984db280063f4ccc06df073ee06ffc8924ea"
+    },
+    {
+      "path": "tests\\test_v5.py",
+      "sha256": "323fbb7186923aafe2f2bfece22cd4b179ddd9f6f5c8b44bda0f88e8bbfe0471"
+    },
+    {
+      "path": "tests\\ui_check.py",
+      "sha256": "186eba2f5c82158a6bb904a218019e415cb9a96a0e9f008d81b907bb77d8e7c8"
+    },
+    {
+      "path": "tests\\ui_v4_check.py",
+      "sha256": "0183cc733bdbbc6db4f051d0541e94b4e0aae12b49fddb8a1f6a7ee827a6bb94"
+    },
+    {
+      "path": "tests\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "求解\\adjustment_report_validation.json",
+      "sha256": "d992794237a16be60cb44532d545714ec58b6c0bb7b63d5b5d53020a927d7fe4"
+    },
+    {
+      "path": "求解\\application_configs_validation.json",
+      "sha256": "141118998edae2d2414fced10f1ff7aff558435127ff1f2f6ea0e847a080cb1c"
+    },
+    {
+      "path": "求解\\participation_validation.json",
+      "sha256": "6e4ca7b3d78c05f113688c811103484e8b11d91dd1855b0bfe38bfcb39de9ddd"
+    },
+    {
+      "path": "求解\\performance_attempts.json",
+      "sha256": "96a95419f1e82b94a46dec086fc1d06254e5dde48045f947ca7d12da3e988cb6"
+    },
+    {
+      "path": "求解\\project_state.yaml",
+      "sha256": "c53e4367a09c394222774a1a5a6efd52a572eb1380ac6a9761c52847c732d1a7"
+    },
+    {
+      "path": "求解\\reproducibility_report.md",
+      "sha256": "2a4968cf6fdec1fedfc7dc084f1d6ed4fbf7e3ad51f32b20798d69474efd8ef7"
+    },
+    {
+      "path": "求解\\saved_feedback_application.json",
+      "sha256": "83ea837f5da7828e3a6029b1bf312cffca5852974fe01e79a34ca1d053c80d83"
+    },
+    {
+      "path": "求解\\scale_validation.json",
+      "sha256": "704da031775b698439ed0c612deaafe0871109766d74e0e0d7e805612d5983a6"
+    },
+    {
+      "path": "求解\\task_cards_validation.json",
+      "sha256": "b862745a04e66a8d4394784cbe155a8d24a3a2a9fafa3914df310a93953fef40"
+    },
+    {
+      "path": "求解\\task_validation.json",
+      "sha256": "699c52e92746fa0a3599bcf512d81605fc985794757b1922c55072e17fc9fed4"
+    },
+    {
+      "path": "求解\\tested_environment.txt",
+      "sha256": "0e6f0f6a0b9f015b81877fd5802c96f511588c11774ce2bc4bd4171c80f9247d"
+    },
+    {
+      "path": "求解\\ui_validation.json",
+      "sha256": "44e68587b7867d0b69ba18ee78795a6ae735512e8cae4bc88cd2f1116e99ffb0"
+    },
+    {
+      "path": "求解\\validation_before_answer_resolution.json",
+      "sha256": "d04af52671f8a5854f0a9fbed9bc9f6f8f302b770cb21c6a816d6701b87fa17e"
+    },
+    {
+      "path": "求解\\validation_results.json",
+      "sha256": "14980c97846c30d43f14af8483416a74aac48f6141c38282cc3da92bf4eef7fa"
+    },
+    {
+      "path": "求解\\计划\\implementation.txt",
+      "sha256": "e6f308a27a16716f8dbd9103dd5952f1262e8ccda5bd48c631bd08f45137ffaa"
+    }
+  ]
+}

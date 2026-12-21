@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "kind": "existing_input_read_only",
+      "counts": {
+        "total": 51,
+        "valid": 50,
+        "invalid": 1,
+        "blank": 0
+      },
+      "warnings": 9,
+      "errors": 1,
+      "error_types": {
+        "Q14无条件选项与其他要求同时出现，请核实": 1
+      },
+      "error_lines": [
+        11
+      ]
+    }
+  ],
+  "data_unchanged": true
+}

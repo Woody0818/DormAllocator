@@ -1,0 +1,4 @@
+project_id: dorm-allocation
+ui_schema: 10
+decisions: [immutable_adjustment_reports, readonly_saved_application_tree, final_room_roster_snapshot, guarded_legacy_recovery]
+passed_gates: [64_unit_tests, task_saved_reopen_ui, full_ui, browser_readonly_review]

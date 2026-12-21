@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-29",
+  "data": "synthetic_only",
+  "unit_tests": 49,
+  "task_ui": "passed",
+  "full_ui": "passed",
+  "browser": "non-localhost HTTP with user Streamlit 1.67.0 passed",
+  "checks": [
+    "default_tolerance_ranges",
+    "noncontinuous_whitelist",
+    "Q14_subset_and_free_text",
+    "independent_witness_and_approval",
+    "conflicting_revisions",
+    "minimum_moves_exhaustive8",
+    "nonconsenting_fixed",
+    "infeasibility_diagnostic",
+    "zero_move_valid",
+    "Jain_same_data_version",
+    "saved_acceptance_rechecks_new_answers",
+    "task_persistence",
+    "scheme_snapshot_display",
+    "anonymous_export",
+    "original_dataset_and_scheme_immutable"
+  ]
+}

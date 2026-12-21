@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-29",
+  "unit_tests": 57,
+  "full_ui": "passed",
+  "task_ui": "passed",
+  "task_cards_ui": "passed",
+  "whole_configuration_ui": "passed with solver start forbidden",
+  "checks": [
+    "whole task/proof/protection/scope/time snapshot",
+    "unsubmitted proof editor restored",
+    "cross-source automatic navigation",
+    "changed-source explicit restore guard",
+    "configuration deletion preserves allocation",
+    "source deletion preserves config record",
+    "preset five requests exact",
+    "actual target questionnaire timestamp verified",
+    "actual epsilon0.06 source verified",
+    "existing original records hash unchanged",
+    "configuration stored NOT_RUN and source ready"
+  ],
+  "saved_configuration": "首轮反馈换寝申请（5人，未运行）"
+}

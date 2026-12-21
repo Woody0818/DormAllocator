@@ -1,0 +1,11 @@
+[
+  {
+    "attempt": 1,
+    "limit_per_stage_seconds": 6,
+    "n51": "FEASIBLE; all second stages retained stage1 fallback",
+    "n52": "UNKNOWN",
+    "n80": "UNKNOWN",
+    "finding": "partial hints plus presolve consumed short budget",
+    "action": "complete x/y/numerator/C/z hints; disable large-model presolve; precompute pair numerators"
+  }
+]

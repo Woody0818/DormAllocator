@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "ui_schema": 5,
+  "checks": [
+    "import",
+    "three_pages",
+    "must_live_together",
+    "async_stages",
+    "frozen_parameters",
+    "temporary_preserved_across_pages",
+    "temporary_replaced_only_on_new_run",
+    "save_stays_in_run_context",
+    "separate_run_and_saved_comparison",
+    "five_metric_overview_no_differences",
+    "single_chart_exclusive_metrics",
+    "named_save",
+    "candidate_saved_once_with_dialog",
+    "search_person",
+    "all_16_answers_inline",
+    "no_redundant_Q14_or_questionnaire",
+    "contact_redaction",
+    "hard_violation_disables_confirm",
+    "manual_preview_confirm",
+    "rollback_all",
+    "machine_adjustment",
+    "new_version_preserves_source",
+    "restart_recovers_saved_only",
+    "delete_saved_preserves_descendants"
+  ],
+  "data": "temporary synthetic only"
+}

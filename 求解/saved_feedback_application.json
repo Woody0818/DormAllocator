@@ -1,0 +1,18 @@
+{
+  "configuration_id": "cedc63d075f345afa8481fd27a6aae1a",
+  "name": "首轮反馈换寝申请（5人，未运行）",
+  "questionnaire": "400664700_按文本_大学生宿舍生活习惯与室友偏好调查_51_51",
+  "questionnaire_created": "2026-11-25T20:59:31+08:00",
+  "source_scheme": "ε=0.06",
+  "applicants": [
+    "S0001",
+    "S0028",
+    "S0034",
+    "S0037",
+    "S0048"
+  ],
+  "execution": "NOT_RUN",
+  "seconds_per_stage": 15,
+  "original_records_unchanged": true,
+  "saved_at": "2026-11-29T02:43:13+08:00"
+}

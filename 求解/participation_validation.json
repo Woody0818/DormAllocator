@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "unit_tests": 61,
+  "full_ui": "passed",
+  "config_ui": "passed",
+  "scope_modes": [
+    "selected",
+    "rooms",
+    "all"
+  ],
+  "checks": [
+    "legacy_defaults_selected",
+    "room_expansion_releases_fixed_roommates",
+    "full_mode_opens_outside_rooms",
+    "outside_room_members_remain_fixed_in_room_mode",
+    "scope_saved_and_restored_with_whole_configuration"
+  ],
+  "fixtures": "synthetic only; no actual allocation changed"
+}
